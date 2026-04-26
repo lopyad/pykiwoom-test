@@ -1,0 +1,20 @@
+[project]
+name = "pykiwoom-test"
+version = "0.1.0"
+description = "Kiwoom OpenAPI+ Trading System"
+readme = "README.md"
+dependencies = [
+    "pykiwoom>=0.1.6",
+    "PyQt5==5.15.4",
+    "pandas==1.3.5",
+    "pywin32>=306",
+]
+requires-python = ">=3.8, <3.9"
+
+[tool.uv]
+managed = true
+constraint-dependencies = [
+    "pyqt5-qt5<=5.15.2",
+    "numpy<1.25.0"
+]
+# Note: Kiwoom API requires 32-bit (x86) Python.
